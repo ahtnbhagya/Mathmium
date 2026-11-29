@@ -376,7 +376,7 @@ const flashcardSubjects = [
             { question: "Which number has a cube of 512?", answer: "8" },
             { question: "A square has an area of 400 cm². Find its side length.", answer: "20 cm" }
         ]
-    },
+    }
    ];
 
 // =========================================================
