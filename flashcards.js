@@ -283,9 +283,7 @@ const flashcardSubjects = [
             { question: "A net consists of six equal squares. Which 3D shape can it form?", answer: "Cube" },
             { question: "A cuboid has a volume of 360 cm³. Its length is 12 cm and width is 6 cm. Find its height.", answer: "5 cm" }
         ]
-    }
-
-];
+    },
 
        // =====================================================
     // SET 10: INEQUALITIES
@@ -379,6 +377,7 @@ const flashcardSubjects = [
             { question: "A square has an area of 400 cm². Find its side length.", answer: "20 cm" }
         ]
     },
+   ];
 
 // =========================================================
 // FRACTION DISPLAY STYLING
