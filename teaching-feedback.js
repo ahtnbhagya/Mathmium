@@ -108,6 +108,13 @@ const parentReviews = [
     date: "November 2026",
     quote: "He really enjoyed the lesson with you! He said that he would like to work with you again since you made it fun."
     
+},
+
+{
+    title: "Parent of a Grade 4 student",
+    date: "December 2026",
+    quote: "Thank you so much for this lesson plan, Nipuni. I greatly appreciate how organized and clearly laid out it is."
+    
 }
     
 ];
