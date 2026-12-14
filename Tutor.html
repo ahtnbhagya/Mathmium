@@ -571,11 +571,11 @@
 
             display: grid;
 
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(4, minmax(0, 1fr));
 
-            gap: 24px;
+            gap: 16px;
 
-            max-width: 900px;
+            max-width: 1100px;
 
             margin: 0 auto;
 
@@ -584,64 +584,94 @@
 
         .journey-card {
 
-            background: rgba(255, 255, 255, 0.84);
-
-            border: 1px solid var(--border);
-
-            border-radius: 22px;
-
-            padding: 38px 30px;
-
-            min-height: 215px;
-
             display: flex;
-
-            flex-direction: column;
 
             align-items: center;
 
             justify-content: center;
 
+            min-height: 72px;
+
+            padding: 18px 16px;
+
+            border: none;
+
+            border-radius: 14px;
+
+            color: #FFFFFF;
+
             text-align: center;
 
-            box-shadow:
+            font-size: 17px;
 
-                0 12px 35px rgba(100, 28, 45, 0.06);
+            font-weight: 700;
 
-            transition: 0.3s ease;
+            line-height: 1.35;
+
+            box-shadow: 0 8px 20px rgba(100, 28, 45, 0.10);
+
+            transition: background-color 0.25s ease, filter 0.25s ease,
+
+                        transform 0.25s ease, box-shadow 0.25s ease;
+
+        }
+
+
+        .journey-card:nth-child(1) {
+
+            background: #8F263D;
+
+        }
+
+
+        .journey-card:nth-child(2) {
+
+            background: #A83E55;
+
+        }
+
+
+        .journey-card:nth-child(3) {
+
+            background: #B94D65;
+
+        }
+
+
+        .journey-card:nth-child(4) {
+
+            background: #C85C72;
 
         }
 
 
         .journey-card:hover {
 
-            transform: translateY(-7px);
+            filter: brightness(0.88);
 
-            background: #FFFFFF;
+            transform: translateY(-3px);
 
-            box-shadow:
-
-                0 20px 45px rgba(100, 28, 45, 0.12);
+            box-shadow: 0 12px 25px rgba(100, 28, 45, 0.16);
 
         }
 
 
-        .journey-card h3 {
+        .journey-card:active,
 
-            font-size: 24px;
+        .journey-card:focus {
 
-            color: var(--wine);
+            filter: brightness(0.76);
 
-            margin-bottom: 12px;
+            outline: none;
 
         }
 
 
-        .journey-card p {
+        .journey-card:focus-visible {
 
-            font-size: 17px;
+            outline: 3px solid var(--wine);
 
-            color: var(--muted);
+            outline-offset: 4px;
 
         }
 
@@ -1896,7 +1926,7 @@
 
             .journey-card {
 
-                padding: 30px 24px;
+                padding: 18px 16px;
 
             }
 
@@ -2476,12 +2506,6 @@ iframe {
             </h2>
 
 
-            <p class="section-description">
-                Discover the experiences, education, and ideas that
-                shape the way I teach Mathematics and create learning
-                materials.
-            </p>
-
         </div>
 
 
@@ -2489,58 +2513,22 @@ iframe {
 
 
             <a href="#highlights" class="journey-card">
-
-                <h3>
-                    Key Highlights
-                </h3>
-
-                <p>
-                    Discover the experiences and interests that shape
-                    my work as a Mathematics tutor and content designer.
-                </p>
-
+                Key Highlights
             </a>
 
 
             <a href="#education" class="journey-card">
-
-                <h3>
-                    Education & Qualifications
-                </h3>
-
-                <p>
-                    Explore my academic background, qualifications,
-                    and professional development.
-                </p>
-
+                Education & Qualifications
             </a>
 
 
             <a href="#experience" class="journey-card">
-
-                <h3>
-                    Experience
-                </h3>
-
-                <p>
-                    Discover my experience in Mathematics tutoring,
-                    educational content creation, research, and engineering.
-                </p>
-
+                Experience
             </a>
 
 
             <a href="#approach" class="journey-card">
-
-                <h3>
-                    Teaching Approach
-                </h3>
-
-                <p>
-                    Learn how I create Mathematics lessons that are
-                    friendly, clear, creative, and supportive.
-                </p>
-
+                Teaching Approach
             </a>
 
         </div>
