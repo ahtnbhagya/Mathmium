@@ -1335,6 +1335,76 @@
       }
     }
 
+
+
+    /* SECTIONS 02–03 — DESKTOP SCREEN FIT */
+    @media (min-width:901px) {
+      .classes-section,
+      .materials-section {
+        height:calc(100svh - 82px);
+        min-height:650px;
+        padding-block:clamp(28px,4vh,55px);
+      }
+
+      .classes-section .classes-heading {
+        margin-bottom:24px;
+      }
+
+      .classes-section .class-cards {
+        gap:20px;
+        align-items:stretch;
+      }
+
+      .classes-section .class-card {
+        padding:22px 24px;
+      }
+
+      .classes-section .class-number {
+        width:clamp(112px,15vh,132px);
+        height:clamp(112px,15vh,132px);
+        margin-bottom:14px;
+      }
+
+      .classes-section .class-card h3 {
+        margin-bottom:8px;
+      }
+
+      .classes-section .class-card p {
+        line-height:1.55;
+      }
+
+      .classes-section .classes-button-wrap {
+        margin-top:22px;
+      }
+
+      .materials-section .materials-grid {
+        gap:clamp(35px,5vw,65px);
+      }
+
+      .materials-section .materials-list {
+        gap:10px 24px;
+        margin:16px auto 22px;
+      }
+
+      .materials-section .materials-visual {
+        height:clamp(390px,64svh,590px);
+        min-height:0;
+      }
+
+      .materials-section .materials-visual img {
+        min-height:0;
+      }
+    }
+
+    /* Keep the sections naturally scrollable on smaller screens. */
+    @media (max-width:900px) {
+      .classes-section,
+      .materials-section {
+        height:auto;
+        min-height:0;
+      }
+    }
+
   </style>
 </head>
 
@@ -1419,7 +1489,6 @@
         <div class="class-card">
           <div class="class-number"><img src="Images/Blue 1.png" alt="1"></div>
           <h3>Understand</h3>
-          <p>Build a strong understanding of mathematical ideas through simple explanations and meaningful examples.</p>
         </div>
 
         <div class="class-card">
@@ -1431,7 +1500,6 @@
         <div class="class-card">
           <div class="class-number"><img src="Images/Blue 3.png" alt="3"></div>
           <h3>Grow</h3>
-          <p>Build confidence and become a more independent Mathematics learner.</p>
         </div>
       </div>
 
@@ -1450,15 +1518,6 @@
           <h2 class="section-title materials-title">Made to Make Mathematics Meaningful</h2>
 
           <p class="section-text materials-text"><strong>Learning materials can make a big difference.</strong></p>
-
-          <p class="section-text materials-text">
-            <strong>
-              Discover thoughtfully designed worksheets, notes,
-              activities, visual resources, lesson slides, and
-              story-based Mathematics materials created to make
-              learning clearer and more engaging.
-            </strong>
-          </p>
 
           <ul class="materials-list">
             <li>Worksheets</li>
