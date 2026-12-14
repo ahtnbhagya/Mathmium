@@ -406,61 +406,6 @@
     .classes-button { background:var(--blue-deep); box-shadow:0 12px 28px rgba(57,120,212,.16); }
     .classes-button:hover { box-shadow:0 17px 38px rgba(57,120,212,.25); }
 
-    /* SECTION 02 — TEACHING MATERIALS */
-    .teaching-materials-section {
-      background:linear-gradient(135deg,#FFFDF8 0%,#FFF8E1 45%,#FFE8A3 100%);
-    }
-
-    .teaching-materials-grid {
-      display:grid;
-      grid-template-columns:minmax(0,1fr) minmax(0,1fr);
-      gap:65px;
-      align-items:center;
-    }
-
-    .teaching-materials-visual {
-      min-height:430px;
-      height:430px;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      overflow:hidden;
-      border-radius:38px;
-      background:linear-gradient(145deg,rgba(255,232,163,.80),rgba(255,253,248,.96));
-      border:1px solid rgba(196,125,0,.08);
-      box-shadow:0 20px 50px rgba(196,125,0,.08);
-    }
-
-    .teaching-materials-visual img {
-      width:100%;
-      height:100%;
-      min-height:430px;
-      object-fit:cover;
-      object-position:center;
-      border-radius:30px;
-      padding:10px;
-    }
-
-    .teaching-materials-content {
-      max-width:650px;
-      text-align:center;
-      margin:0 auto;
-    }
-
-    .teaching-materials-label,
-    .teaching-materials-title { color:var(--yellow-deep); }
-
-    .teaching-materials-text { color:var(--text-soft); }
-
-    .teaching-materials-button {
-      background:var(--yellow-deep);
-      box-shadow:0 12px 28px rgba(196,125,0,.16);
-    }
-
-    .teaching-materials-button:hover {
-      box-shadow:0 17px 38px rgba(196,125,0,.25);
-    }
-
     /* SECTION 03 — MATERIALS */
     .materials-section {
       background:linear-gradient(135deg,#FFFDF8 0%,#FFF8E1 45%,#FFE8A3 100%);
@@ -1558,27 +1503,68 @@
       }
     }
 
-    /* TEACHING MATERIALS SECTION — RESPONSIVE LAYOUT */
-    #materials { scroll-margin-top:90px; }
+
+    /* SECTION 02 — TEACHING MATERIALS */
+    .classes-feature {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+      gap:clamp(35px,5vw,70px);
+      align-items:center;
+    }
+
+    .classes-visual {
+      width:100%;
+      height:clamp(350px,58vh,560px);
+      min-width:0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+      border-radius:38px;
+      background:linear-gradient(145deg,rgba(220,235,255,.90),rgba(247,251,255,.96));
+      border:1px solid rgba(57,120,212,.10);
+      box-shadow:0 20px 50px rgba(57,120,212,.08);
+    }
+
+    .classes-visual img {
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center;
+      border-radius:30px;
+      padding:10px;
+    }
+
+    .classes-content {
+      max-width:650px;
+      min-width:0;
+      text-align:center;
+      margin:0 auto;
+    }
+
+    .classes-intro { color:var(--text-soft); }
+    .classes-content .classes-button { margin-top:8px; }
 
     @media (max-width:900px) {
-      .teaching-materials-grid {
+      .classes-feature {
         grid-template-columns:minmax(0,1fr);
-        gap:28px;
+        gap:32px;
       }
-      .teaching-materials-visual {
-        min-height:0;
-        height:clamp(240px,62vw,350px);
-      }
-      .teaching-materials-visual img {
-        min-height:0;
-        height:100%;
-      }
-      .teaching-materials-content { max-width:100%; }
+
+      .classes-visual { height:clamp(300px,55vw,430px); }
+      .classes-content { max-width:100%; }
     }
 
     @media (max-width:700px) {
-      #materials { scroll-margin-top:130px; }
+      .classes-feature { gap:26px; }
+
+      .classes-visual {
+        height:clamp(230px,65vw,360px);
+        border-radius:28px;
+      }
+
+      .classes-visual img { border-radius:22px; }
     }
 
   </style>
@@ -1653,32 +1639,28 @@
     </div>
   </section>
 
-  <!-- SECTION 02 — TEACHING MATERIALS -->
-  <section class="section teaching-materials-section" id="classes">
+  <!-- SECTION 02 -->
+  <section class="section classes-section" id="classes">
     <div class="section-inner" id="materials">
-      <div class="teaching-materials-grid">
-
-        <!-- IMAGE ON THE LEFT -->
-        <div class="teaching-materials-visual">
-          <img src="Images/notes.jpg" alt="Mathematics teaching notes">
+      <div class="classes-feature">
+        <div class="classes-visual">
+          <img src="Images/notes.jpg" alt="Mathematics teaching materials and notes">
         </div>
 
-        <!-- TEXT AND BUTTON ON THE RIGHT -->
-        <div class="teaching-materials-content">
-          <div class="section-label teaching-materials-label">02 — Teaching materials</div>
-          <h2 class="section-title teaching-materials-title">Discover Mathematics in a Different Way</h2>
-          <p class="section-text teaching-materials-text">
+        <div class="classes-content">
+          <div class="section-label classes-label">02 — Teaching materials</div>
+          <h2 class="section-title classes-title">Discover Mathematics in a Different Way</h2>
+          <p class="section-text classes-intro">
             <strong>Every child learns differently. That's why learning Mathematics should be fun, meaningful and engaging.</strong>
           </p>
-          <a href="materials.html" class="section-button teaching-materials-button">Explore Teaching Materials</a>
+          <a href="materials.html" class="section-button classes-button">Explore Teaching Materials</a>
         </div>
-
       </div>
     </div>
   </section>
 
   <!-- SECTION 03 -->
-  <section class="section materials-section" id="materials-resources">
+  <section class="section materials-section" id="materials-library">
     <div class="section-inner">
       <div class="materials-grid">
         <div class="materials-content">
