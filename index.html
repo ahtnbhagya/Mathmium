@@ -415,7 +415,9 @@
 
     .materials-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
 
-    .materials-content { max-width:650px; text-align:center; margin-left:auto; margin-right:auto; }
+    /* Keep the materials text left and image right on laptop/desktop */
+    .materials-content { order:1; max-width:650px; text-align:center; margin-left:auto; margin-right:auto; }
+    .materials-visual { order:2; }
     .materials-label,.materials-title { color:var(--yellow-deep); }
     .materials-text { color:var(--text-soft); }
 
@@ -832,6 +834,10 @@
       .quiz-zone-content,.join-content,.order-content,.contact-content {
         max-width:100%;
       }
+
+      /* On tablet/phone widths, show the materials image before its text */
+      .materials-visual { order:1; }
+      .materials-content { order:2; }
 
       .about-visual,.materials-visual,.boost-visual,.reviews-visual,
       .join-visual,.order-visual,.contact-visual {
