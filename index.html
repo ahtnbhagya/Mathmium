@@ -1310,6 +1310,15 @@
       }
     }
 
+    /* SECTION 01 — neatly stack the tutor links on phone screens */
+    @media (max-width:700px) {
+      .about-content .section-button {
+        display:flex;
+        width:min(100%, 260px);
+        margin:12px auto 0 !important;
+      }
+    }
+
     @media (max-width:380px) {
       nav {
         gap:8px 12px;
@@ -1665,6 +1674,10 @@
   <section class="section materials-section" id="materials-library">
     <div class="section-inner">
       <div class="materials-grid">
+        <div class="materials-visual">
+          <img src="Images/Material.jpg" alt="Mathematics learning materials">
+        </div>
+
         <div class="materials-content">
           <div class="section-label materials-label">03 — Mathematics Materials</div>
           <h2 class="section-title materials-title">Made to Make Mathematics Meaningful</h2>
@@ -1685,10 +1698,6 @@
           <div class="materials-button-wrap">
             <a href="materials.html" class="section-button materials-button">Explore the Materials</a>
           </div>
-        </div>
-
-        <div class="materials-visual">
-          <img src="Images/Material.jpg" alt="Mathematics learning materials">
         </div>
       </div>
     </div>
