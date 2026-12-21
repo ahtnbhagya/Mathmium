@@ -93,7 +93,12 @@ const additionFiles = [
     "Images/Primary/4 Addition & Subtraction/P4 13.gif",
     "Images/Primary/4 Addition & Subtraction/P4 14.gif",
     "Images/Primary/4 Addition & Subtraction/P4 15.gif",
-    "Images/Primary/4 Addition & Subtraction/P4 12.gif"
+    "Images/Primary/4 Addition & Subtraction/P4 12.gif",
+    "Images/Primary/4 Addition & Subtraction/P4 19.gif",
+    "Images/Primary/4 Addition & Subtraction/P4 11.gif",
+    "Images/Primary/4 Addition & Subtraction/P4 16.gif",
+    "Images/Primary/4 Addition & Subtraction/P4 17.gif",
+    "Images/Primary/4 Addition & Subtraction/P4 18.gif"
 
 ];
 
@@ -121,7 +126,7 @@ const fractionsFiles = [
 
 const multiplicationDivisionFiles = [
 
-    "Images/Primary/6 Multiplication & Division /P6 1.gif",
-    "Images/Primary/6 Multiplication & Division /P6 2.gif"
+    "Images/Primary/6 Multiplication & Division/P6 1.gif",
+    "Images/Primary/6 Multiplication & Division/P6 2.gif"
 
 ];
