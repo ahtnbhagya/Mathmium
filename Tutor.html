@@ -781,7 +781,8 @@
         }
 
 
-        .education-card.engineering-membership-card {
+        /* Center the final card whenever the total number of cards is odd. */
+        .education-card:last-child:nth-child(odd) {
 
             grid-column: 1 / -1;
 
@@ -1931,15 +1932,6 @@
             }
 
 
-            .education-card.engineering-membership-card {
-
-                grid-column: auto;
-
-                width: 100%;
-
-            }
-
-
             .education-card {
 
                 padding: 34px 24px;
@@ -2263,6 +2255,12 @@ iframe {
     .research-projects,
     .difference-grid {
         grid-template-columns: minmax(0, 1fr);
+    }
+
+    .education-card:last-child:nth-child(odd) {
+        grid-column: auto;
+        width: 100%;
+        justify-self: stretch;
     }
 
     .highlight-card:last-child {
