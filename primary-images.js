@@ -1,3 +1,4 @@
+
 /* =========================================================
    MATHMIUM
    PRIMARY MATHEMATICS
@@ -66,8 +67,7 @@ const measuringFiles = [
     "Images/Primary/3 Measuring Activities/P3 3 0.gif",
     "Images/Primary/3 Measuring Activities/P3 4.gif",
     "Images/Primary/3 Measuring Activities/P3 5.gif",
-    "Images/Primary/3 Measuring Activities/P3 6.gif",
-    
+    "Images/Primary/3 Measuring Activities/P3 6.gif"
 
 ];
 
@@ -94,6 +94,7 @@ const additionFiles = [
     "Images/Primary/4 Addition & Subtraction/P4 14.gif",
     "Images/Primary/4 Addition & Subtraction/P4 15.gif",
     "Images/Primary/4 Addition & Subtraction/P4 12.gif"
+
 ];
 
 
@@ -101,11 +102,26 @@ const additionFiles = [
    05 — FRACTIONS
 
    Folder:
-   images/Primary/5 Fractions/
+   images/Primary/5 Fraction/
 ========================================================= */
 
 const fractionsFiles = [
 
     "Images/Primary/5 Fraction/1.gif"
+
+];
+
+
+/* =========================================================
+   06 — MULTIPLICATION & DIVISION
+
+   Folder:
+   images/Primary/6 Multiplication & Division /
+========================================================= */
+
+const multiplicationDivisionFiles = [
+
+    "Images/Primary/6 Multiplication & Division /P6 1.gif",
+    "Images/Primary/6 Multiplication & Division /P6 2.gif"
 
 ];
